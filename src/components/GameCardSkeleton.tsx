@@ -2,8 +2,8 @@ import { Card, Skeleton, SkeletonText } from "@chakra-ui/react";
 
 const GameCardSkeleton = () => {
   return (
-    <Card.Root width="300px" borderRadius={10} overflow="hidden">
-      <Skeleton height="200px" />
+    <Card.Root width="300px" variant="elevated">
+      <Skeleton height="2 00px" />
       <Card.Body>
         <SkeletonText />
       </Card.Body>
